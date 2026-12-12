@@ -1,28 +1,27 @@
 # Architecture
 
-## Overview
-
-KavCraft's production server runs on a VDS. The separate documentation/backup copy contains multiple server artifacts, so it does not establish the exact engine build currently deployed. The public portfolio intentionally omits hosting access, network, authentication, and deployment implementation details.
+I run KavCraft production on a VDS. BentoBox and BSkyBlock form the island foundation; I build on top of them with my own addons, third-party plugins, and custom gameplay systems.
 
 ```mermaid
 flowchart TB
-  Player[Player] --> Runtime["KavCraft production server · VDS"]
+  Player[Player] --> Runtime["KavCraft production · VDS"]
   Runtime --> Bento[BentoBox]
   Bento --> Sky[BSkyBlock]
   Bento --> ThirdAddons["Third-party addons"]
   Bento --> KavAddons["KavCraftIslandManager\nKavCraftUpgrades"]
-  Runtime --> ThirdPlugins["Third-party gameplay and service plugins"]
-  Runtime --> KavTools["KavCraft systems\nsource availability varies"]
-  Runtime --> Radio["KavCraft Radio · custom"]
+  Runtime --> ThirdPlugins["Third-party plugins and services"]
+  Runtime --> KavSystems["My custom systems"]
+  KavSystems --> Radio["KavCraft Radio"]
+  Radio --> Browser["Player-linked browser tab"]
 ```
 
 ## BentoBox addon design
 
-KavCraftIslandManager and KavCraftUpgrades have Java source and addon descriptors in the reviewed backup. They are separate addons layered on BentoBox. Other components have mixed source availability; see [Custom Systems](CUSTOM_SYSTEMS.md).
+I developed KavCraftIslandManager and KavCraftUpgrades as separate BentoBox addons. They extend the island layer rather than replacing BentoBox or BSkyBlock. I keep their source code outside this documentation-only portfolio.
 
 ## KavCraft Radio
 
-The owner confirms that KavCraft Radio is a fully custom system running on the VDS. Players link the in-game session with a browser tab, select a channel, and control playback from the game. The private implementation is not included in this portfolio.
+I built KavCraft Radio as my own end-to-end system, including the plugin, infrastructure, and service layer. A player opens an in-game link to pair their account with a browser tab, then chooses a channel and controls playback from the game. I run the system on my VDS.
 
 ## Player interaction
 
@@ -30,12 +29,13 @@ The owner confirms that KavCraft Radio is a fully custom system running on the V
 sequenceDiagram
   actor Player
   participant UI as Menus and commands
-  participant Systems as Plugin systems
+  participant Systems as My plugin systems
   participant Skyblock as BentoBox / BSkyBlock
   Player->>UI: Use a configured feature
-  UI->>Systems: Invoke a configured action
-  Systems->>Skyblock: Use island context where integrated
-  Skyblock-->>Systems: Island state or event
-  Systems-->>Player: Feature response
-  Note over Systems,Skyblock: Conceptual system view; plugin-level interactions vary
+  UI->>Systems: Invoke the feature
+  Systems->>Skyblock: Use island context where relevant
+  Skyblock-->>Systems: Return island state or event
+  Systems-->>Player: Show the result
 ```
+
+The diagram shows the general layout; individual features use the parts they need.
