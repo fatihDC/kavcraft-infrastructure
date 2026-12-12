@@ -1,4 +1,3 @@
 flowchart LR
-  System["KavCraft production system"] --> VDS["VDS production server"]
-  VDS --> Test["Confirmed load test\n100 concurrent players · 20 TPS"]
-  VDS -. "release and rollback details private" .-> Process["Deployment workflow"]
+  KavCraft["KavCraft"] --> VDS["Production · VDS"]
+  VDS --> Test["My load test\n100 concurrent players · 20 TPS"]
