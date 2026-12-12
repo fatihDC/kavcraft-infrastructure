@@ -40,7 +40,7 @@ flowchart TB
 
 ## Performance
 
-I tested KavCraft on my production VDS with **100 concurrent players while maintaining 20 TPS**. I describe the result of that test; I do not claim an unmeasured MSPT figure.
+I tested KavCraft on my production VDS with **100 concurrent players while maintaining 20 TPS**.
 
 ## Explore the project
 
