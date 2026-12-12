@@ -1,50 +1,48 @@
 # KavCraft
-### Infrastructure, Systems Architecture & Engineering
-
-**A Custom-Engineered Skyblock Network**
+### My Minecraft Skyblock systems and infrastructure project
 
 ![Platform](https://img.shields.io/badge/Platform-Minecraft%20Skyblock-5B8731) ![Portfolio](https://img.shields.io/badge/Portfolio-systems%20engineering-2C7A7B)
 
-Hi, welcome to my KavCraft portfolio. This is where I share the systems work behind a Minecraft Skyblock project: how its island platform fits together, where custom features sit alongside third-party plugins, and what I learned connecting progression, economy, and server operations.
+Hi! I build and run KavCraft, my Minecraft Skyblock project on a VDS. This repository is my portfolio for the systems I work on: BentoBox island features, custom addons, player progression, economy integrations, and the infrastructure that brings them together. I keep the public material focused on how the project is designed, without sharing private server files or access details.
 
-This repository is a documentation-only overview. It does not include production settings, plugin binaries or source, player/world data, logs, or screenshots.
+## How I put the system together
 
-## What the project includes
-
-KavCraft's production server runs on a VDS. A separate backup copy is used for basic maintenance and documentation; it contains more than one server artifact, so the precise production engine build is not listed here. Java runtime and deployment implementation details are kept private.
-
-The system is built around BentoBox and BSkyBlock, with additional plugins, scripts, and KavCraft-specific addons.
+I run the production server on a VDS. BentoBox and its BSkyBlock game mode provide the island foundation; third-party plugins and my own systems add gameplay, progression, menus, and services.
 
 ```mermaid
 flowchart TB
-  Player[Player] --> Runtime["KavCraft production server · VDS"]
+  Player[Player] --> Runtime["KavCraft production · VDS"]
   Runtime --> Bento[BentoBox]
   Bento --> Sky[BSkyBlock]
-  Bento --> Addons["Third-party and KavCraft addons"]
-  Runtime --> Plugins["Gameplay · menus · permissions · economy APIs"]
-  Runtime --> Custom["KavCraft systems\nsource availability varies"]
+  Bento --> ThirdAddons["Third-party addons"]
+  Bento --> KavAddons["My BentoBox addons"]
+  Runtime --> Plugins["Gameplay and service plugins"]
+  Runtime --> Custom["My custom systems"]
+  Custom --> Radio["KavCraft Radio"]
+  Radio --> Browser["Player-linked browser tab"]
 ```
 
-For a closer look, start with [Architecture](docs/ARCHITECTURE.md) or browse the [editable diagrams](diagrams/).
+### Technologies
 
-## Systems I worked on
+- Minecraft Java server, running on a VDS
+- BentoBox and BSkyBlock
+- Java-based BentoBox addons, Skript, and plugin integrations
+- Custom player-facing progression and service systems
 
-- **Island features:** Java source is available for the KavCraftIslandManager and KavCraftUpgrades BentoBox addons.
-- **Mining progression:** the player interface presents 14 personal upgrade entries.
-- **Automated Farmer:** configuration defines a 10-level storage and sales progression.
-- **Spawner and island economy:** project configuration connects active spawner activity with a separate island Öz balance and market.
-- **KavCraft Radio:** a fully custom, KavCraft-owned system. Players link the in-game session to a browser tab, choose a channel, and control playback in game. Its private implementation runs on the VDS.
-- **Additional integrations:** mining, fishing, markets, minions, and utility features appear in the project, with varying levels of source availability.
+## Systems I built and configured
 
-Some custom implementation details are private or absent from the documentation backup. The [custom systems guide](docs/CUSTOM_SYSTEMS.md) explains what is confirmed and what remains unspecified.
+- **BentoBox addons:** I developed KavCraftIslandManager and KavCraftUpgrades as addons that extend the island platform.
+- **Mining progression:** I designed a 14-step mining upgrade system.
+- **Farmer:** I configured a 10-level storage and sales progression.
+- **Economy:** I keep primary money, Island Öz, Maden Öz, and KavCoin distinct; I do not present them as interchangeable balances.
+- **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
+- **KavCraft Radio:** I built the system end to end, including its plugin, infrastructure, and service layer. Players pair their in-game account with a browser tab, choose a channel, and control playback in game. I run it on my VDS.
 
-## Economy and performance
+## Performance
 
-The reviewed files refer to four separate value types: primary money, island Öz, Maden Öz, and KavCoin. Their full relationships are not known, so I describe them separately in the [economy overview](docs/ECONOMY_SYSTEM.md).
+I tested KavCraft on my production VDS with **100 concurrent players while maintaining 20 TPS**. I describe the result of that test; I do not claim an unmeasured MSPT figure.
 
-**VDS load-test result:** KavCraft was tested with 100 concurrent players while maintaining 20 TPS. See [Performance](docs/PERFORMANCE.md) for the scope of that result and the details not included in the public record.
-
-## Explore the portfolio
+## Explore the project
 
 - [Project audit](docs/PROJECT_AUDIT.md)
 - [Architecture](docs/ARCHITECTURE.md)
@@ -52,7 +50,7 @@ The reviewed files refer to four separate value types: primary money, island Öz
 - [Custom systems](docs/CUSTOM_SYSTEMS.md)
 - [Performance](docs/PERFORMANCE.md)
 - [LinkedIn summary](docs/LINKEDIN.md)
-- [Mermaid diagrams](diagrams/)
-- [Security notes](SECURITY.md)
+- [System diagrams](diagrams/)
+- [Security policy](SECURITY.md)
 
-The license is still undecided; see [LICENSE](LICENSE) for the current status.
+I have not chosen a code license yet. See [LICENSE](LICENSE) for the current status.
