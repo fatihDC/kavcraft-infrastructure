@@ -1,18 +1,14 @@
 # Security Policy
 
-## Scope
+I keep this repository focused on public portfolio documentation. It must not contain passwords, tokens, private endpoints, production configuration files, databases, player records, UUID lists, logs, world files, plugin binaries, private keys, certificates, or server backups.
 
-This repository is documentation-only. It must not contain credentials, access tokens, private endpoints, production configurations, databases, player records, UUID lists, logs, worlds, plugin JARs, private keys, certificates, or VDS transfer snapshots.
+## Reporting a concern
 
-## Reporting
+If you find a possible exposure, contact me through a private channel. Share only the affected file or path and the type of concern; do not post or repeat the sensitive value in a public issue.
 
-Do not open a public issue containing a secret or personal data. Contact the repository owner through a private channel and include only the affected file/path and the type of exposure. Do not reproduce the value.
+## If I find an exposure
 
-## If exposure is suspected
-
-1. Remove the affected artifact from the publication set.
-2. Revoke or rotate any real credential that may have been exposed.
-3. Review repository history and any copies already distributed.
-4. Re-audit the sanitized repository before publishing again.
-
-The original KavCraft working directory is not a safe publication source. Only reviewed files from this separate portfolio directory are in scope.
+1. I remove the affected file from the publication set.
+2. I revoke or rotate any real credential that may have been exposed.
+3. I review repository history and copies that may have been distributed.
+4. I recheck the public files before publishing again.
