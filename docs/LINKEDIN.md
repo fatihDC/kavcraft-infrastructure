@@ -1,6 +1,6 @@
 # KavCraft — My Infrastructure and Systems Project
 
-I build and run KavCraft, my Minecraft Skyblock project on a VDS. I work on the infrastructure and player-facing systems that bring the server together, including BentoBox and BSkyBlock addons, a 14-step mining progression, a 10-level Farmer system, and my own island-scoped Öz economy.
+I build and run KavCraft, my Minecraft Skyblock project on a VDS. I work on the infrastructure and player-facing systems that bring the server together, including BentoBox and BSkyBlock addons, my 14-step mining-skill progression across staged mine areas, a 10-level Farmer system, and my own island-scoped Öz economy.
 
 I also built KavCraft Radio end to end: its plugin, infrastructure, and service layer are mine. Players pair their in-game account with a browser tab, choose a channel, and control playback in game.
 
