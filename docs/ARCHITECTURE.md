@@ -11,8 +11,13 @@ flowchart TB
   Bento --> KavAddons["KavCraftIslandManager\nKavCraftUpgrades"]
   Runtime --> ThirdPlugins["Third-party plugins and services"]
   Runtime --> KavSystems["My custom systems"]
+  Player --> InGame["Minecraft /radyo and in-game controls"]
   KavSystems --> Radio["KavCraft Radio"]
-  Radio --> Browser["Player-linked browser tab"]
+  InGame -->|/radyo| Radio
+  Radio -->|Player-specific link| Browser["Background browser player"]
+  Browser --> Identity["Shows linked player name and rank"]
+  Browser --> Audio["Selected channel audio"]
+  InGame -->|Channel, playback and volume| Radio
 ```
 
 ## BentoBox addon design
@@ -21,7 +26,24 @@ I developed KavCraftIslandManager and KavCraftUpgrades as separate BentoBox addo
 
 ## KavCraft Radio
 
-I built KavCraft Radio as my own end-to-end system, including the plugin, infrastructure, and service layer. A player opens an in-game link to pair their account with a browser tab, then chooses a channel and controls playback from the game. I run the system on my VDS.
+I built KavCraft Radio end to end: its plugin, infrastructure, and service layer. I designed `/radyo` to generate a player-specific link that opens the browser player in the background. The page shows the linked player’s in-game name and rank and plays the selected station; players can change channels, start or stop playback, and adjust volume from inside the game without switching tabs. I run the service on my VDS and keep the private link format and implementation out of this portfolio.
+
+```mermaid
+sequenceDiagram
+  actor Player
+  participant Game as In-game /radyo menu
+  participant Radio as KavCraft Radio
+  participant Browser as Background browser player
+  Player->>Game: Run /radyo
+  Game->>Radio: Request a player-specific link
+  Radio-->>Game: Return the link
+  Game-->>Browser: Open the player page in the background
+  Browser->>Radio: Load the linked player session
+  Radio-->>Browser: Show player name and rank; play audio
+  Player->>Game: Select channel, playback, or volume
+  Game->>Radio: Apply in-game controls
+  Radio-->>Browser: Update selected audio
+```
 
 ## Player interaction
 

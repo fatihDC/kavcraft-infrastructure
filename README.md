@@ -18,8 +18,13 @@ flowchart TB
   Bento --> KavAddons["My BentoBox addons"]
   Runtime --> Plugins["Gameplay and service plugins"]
   Runtime --> Custom["My custom systems"]
+  Player --> InGame["Minecraft /radyo and in-game controls"]
   Custom --> Radio["KavCraft Radio"]
-  Radio --> Browser["Player-linked browser tab"]
+  InGame -->|/radyo| Radio
+  Radio -->|Player-specific link| Browser["Background browser player"]
+  Browser --> Identity["Shows linked player name and rank"]
+  Browser --> Audio["Selected channel audio"]
+  InGame -->|Channel, playback and volume| Radio
 ```
 
 ### Technologies
@@ -37,13 +42,19 @@ flowchart TB
 - **Farmer:** I configured a 10-level storage and sales progression.
 - **Economy:** I built the island-scoped Öz system myself and keep it distinct from primary money, Maden Öz, and KavCoin.
 - **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
-- **KavCraft Radio:** I built the system end to end, including its plugin, infrastructure, and service layer. Players pair their in-game account with a browser tab, choose a channel, and control playback in game. I run it on my VDS.
+- **KavCraft Radio:** I built the plugin, infrastructure, and service layer end to end. I designed `/radyo` to generate a player-specific link that opens a browser audio player in the background and displays the linked player’s in-game name and rank. Players change channels, control playback, and adjust volume in game without switching tabs. I run it on my VDS.
 
 ## Mining system preview
 
 ![KavCraft mining area overview](assets/mining/01-maden-alani-genel.png)
 
 I designed mining as a progression across staged mine areas. [Browse the mining screenshots](docs/MINING_GALLERY.md) to see the atlas, skill interfaces, and ore storage.
+
+## KavCraft Radio preview
+
+![KavCraft Radio browser player](assets/radio/01-kavcraft-radio-player.png)
+
+[See the radio screenshots and player flow](docs/RADIO_GALLERY.md).
 
 ## Performance
 
@@ -57,6 +68,7 @@ I tested KavCraft on my production VDS with **100 concurrent players while maint
 - [Custom systems](docs/CUSTOM_SYSTEMS.md)
 - [Project stories](docs/PROJECT_STORIES.md)
 - [Performance](docs/PERFORMANCE.md)
+- [KavCraft Radio screenshots](docs/RADIO_GALLERY.md)
 - [LinkedIn summary](docs/LINKEDIN.md)
 - [System diagrams](diagrams/)
 - [Security policy](SECURITY.md)

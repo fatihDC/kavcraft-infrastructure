@@ -50,9 +50,11 @@ I configured Farmer as a 10-level storage and sales progression, then worked on 
 
 ## KavCraft Radio
 
-I built KavCraft Radio as my own end-to-end system, including the plugin, infrastructure, and service layer. A player opens a link in game to pair their account with a browser tab, then chooses or changes a channel and controls playback from the game. I run the system on my VDS. I designed the player flow and the service behind it as one KavCraft system, while keeping its private implementation and operational details out of this repository.
+I built KavCraft Radio end to end: its plugin, infrastructure, and service layer. I designed `/radyo` to generate a player-specific link that opens the browser player in the background. The page shows the linked player’s in-game name and rank and plays the selected station; players can change channels, start or stop playback, and adjust volume from inside the game without switching tabs. I run the service on my VDS and keep the private link format and implementation out of this portfolio.
 
 **Status:** VDS-confirmed; implementation code stays private.
+
+**Screenshots:** [Open the radio gallery](RADIO_GALLERY.md).
 ## Dörtyol — four-route spawn hub
 
 I built Dörtyol as a custom warp around my main spawn island. From one central point, players can choose four themed islands: forest, ice, volcano, and desert. I matched each route with a different mob challenge so the hub gives players a choice of difficulty, not just a shortcut between places. I designed the routes to make the surrounding areas feel like distinct parts of the same world. The public portfolio leaves exact locations and detailed mob behavior out.
