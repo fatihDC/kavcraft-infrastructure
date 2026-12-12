@@ -40,6 +40,7 @@ flowchart TB
 - **Mining progression:** I built the system myself, with a 14-step mining-skill path across staged mine areas.
 - **Dörtyol:** I built a four-route warp from the main spawn to forest, ice, volcano, and desert islands, each with a different mob challenge.
 - **Farmer:** I configured a 10-level storage and sales progression.
+- **Minion roles:** I extended an existing minion platform with a miner that creates a 3×3 automatic excavation platform and a fisher with a dedicated fishing pool. I also built a custom coal-fuel flow. [See the screenshots](docs/MINION_GALLERY.md).
 - **Economy:** I built the island-scoped Öz system myself and keep it distinct from primary money, Maden Öz, and KavCoin.
 - **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
 - **KavCraft Radio:** I built the plugin, infrastructure, and service layer end to end. I designed `/radyo` to generate a player-specific link that opens a browser audio player in the background and displays the linked player’s in-game name and rank. Players change channels, control playback, and adjust volume in game without switching tabs. I run it on my VDS.
@@ -49,6 +50,12 @@ flowchart TB
 ![KavCraft mining area overview](assets/mining/01-maden-alani-genel.png)
 
 I designed mining as a progression across staged mine areas. [Browse the mining screenshots](docs/MINING_GALLERY.md) to see the atlas, skill interfaces, and ore storage.
+
+## Minion system preview
+
+![KavCraft miner minion working with its custom 3×3 platform](assets/minions/01-minyon-madenci-3x3.png)
+
+[See the miner, fisher, and fuel screenshots](docs/MINION_GALLERY.md).
 
 ## KavCraft Radio preview
 
@@ -68,6 +75,7 @@ I tested KavCraft on my production VDS with **100 concurrent players while maint
 - [Custom systems](docs/CUSTOM_SYSTEMS.md)
 - [Project stories](docs/PROJECT_STORIES.md)
 - [Performance](docs/PERFORMANCE.md)
+- [Minion screenshots](docs/MINION_GALLERY.md)
 - [KavCraft Radio screenshots](docs/RADIO_GALLERY.md)
 - [LinkedIn summary](docs/LINKEDIN.md)
 - [System diagrams](diagrams/)

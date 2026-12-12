@@ -28,13 +28,17 @@ I designed and built KavCraft's mining system myself. Its core is a 14-step mini
 
 I wanted fishing to feel like its own progression system, so I developed a local pilot with more than a single catch action. The source covers a fishing minigame, player progression, rod upgrades and perks, catch and reward handling, records, and competition features. I split the work into focused components so I could refine the gameplay loop and its rewards independently. This project shows the kind of player-facing system I like building: a familiar activity with a deeper reason to keep playing.
 
-**Status:** Local pilot with source in my project materials.
+**Status:** VDS-confirmed; I run the custom miner and fisher roles and their fuel flow on KavCraft.
+
+**Screenshots:** [Open the minion gallery](MINION_GALLERY.md).
 
 ## Minion integrations
 
-I built custom bridges around the existing minion platform for miner and fisher roles. My work covers custom fuel and progression flows, player menus, and routing the resulting items into island storage and related systems. I paid particular attention to integration behavior so the custom bridges could work alongside the existing minion lifecycle. This is a good example of my work extending a third-party platform instead of replacing it.
+I extended an existing minion platform with two role-specific gameplay loops. My miner minion creates a 3×3 automatic excavation platform, while my fisher minion works with a dedicated integrated fishing pool. I also built a custom fuel flow: players can add coal, see the remaining runtime, and reclaim unused fuel; when storage is full, the minion keeps its remaining work time instead of consuming fuel. I connected these behaviors with the wider island item and progression flow. My contribution is the custom logic and integration around the existing platform, not authorship of its base plugin.
 
-**Status:** Local pilot with source in my project materials.
+**Status:** VDS-confirmed; I run the custom miner and fisher roles and their fuel flow on KavCraft.
+
+**Screenshots:** [Open the minion gallery](MINION_GALLERY.md).
 
 ## Markets and currency features
 
