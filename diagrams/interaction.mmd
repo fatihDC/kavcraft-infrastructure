@@ -1,0 +1,13 @@
+sequenceDiagram
+  actor Player
+  participant UI as Menus / Skript
+  participant Plugin as Plugins
+  participant API as LuckPerms / Vault APIs
+  participant Island as BentoBox / BSkyBlock
+  Player->>UI: Open configured menu or command
+  UI->>Plugin: Execute configured action
+  Plugin->>API: Permission or money API where configured
+  Plugin->>Island: Island state where integrated
+  Island-->>Plugin: Island context/events
+  Plugin-->>Player: Response or progression result
+  Note over Plugin,Island: Intended integration; live validation not performed

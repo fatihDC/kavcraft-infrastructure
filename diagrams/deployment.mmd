@@ -1,0 +1,5 @@
+flowchart LR
+  Checkout["Working checkout"] --> Local["Local Windows launcher"]
+  Local --> Test["Test process not audited"]
+  Test --> Stage["Staging: unknown"]
+  Stage --> Prod["Production promotion/rollback: unknown"]

@@ -1,0 +1,9 @@
+flowchart TB
+  Player[Player] --> Runtime["Single server checkout\nactive build to confirm"]
+  Runtime --> Bento[BentoBox]
+  Bento --> Sky[BSkyBlock]
+  Bento --> Standard["Third-party BentoBox addons"]
+  Bento --> KAddons["KavCraftIslandManager\nKavCraftUpgrades"]
+  Runtime --> Third["Third-party plugins"]
+  Runtime --> Custom["KavCraft plugins\nsource availability varies"]
+  Runtime --> Spark["spark configured\nno report reviewed"]

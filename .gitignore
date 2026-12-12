@@ -1,0 +1,33 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Secrets and operational material (never add these to this portfolio)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.log
+
+# Minecraft/server artifacts
+server.properties
+server.jar
+*.jar
+world/
+world_*/
+plugins/
+logs/
+crash-reports/
+playerdata/
