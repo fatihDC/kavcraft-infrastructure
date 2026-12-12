@@ -1,5 +1,4 @@
 flowchart LR
-  Checkout["Working checkout"] --> Local["Local Windows launcher"]
-  Local --> Test["Test process not audited"]
-  Test --> Stage["Staging: unknown"]
-  Stage --> Prod["Production promotion/rollback: unknown"]
+  System["KavCraft production system"] --> VDS["VDS production server"]
+  VDS --> Test["Confirmed load test\n100 concurrent players · 20 TPS"]
+  VDS -. "release and rollback details private" .-> Process["Deployment workflow"]

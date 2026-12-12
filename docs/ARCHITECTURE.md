@@ -2,34 +2,28 @@
 
 ## Overview
 
-KavCraft is a customized Minecraft Skyblock environment using the Purpur/Paper ecosystem, BentoBox, and BSkyBlock. Reviewed files include more than one server artifact, so the active production build is unknown. The public portfolio intentionally avoids hosting, network, authentication, and deployment specifics.
+KavCraft's production server runs on a VDS. The separate documentation/backup copy contains multiple server artifacts, so it does not establish the exact engine build currently deployed. The public portfolio intentionally omits hosting access, network, authentication, and deployment implementation details.
 
 ```mermaid
 flowchart TB
-  Player[Player] --> Runtime["Minecraft server environment"]
+  Player[Player] --> Runtime["KavCraft production server · VDS"]
   Runtime --> Bento[BentoBox]
   Bento --> Sky[BSkyBlock]
   Bento --> ThirdAddons["Third-party addons"]
   Bento --> KavAddons["KavCraftIslandManager\nKavCraftUpgrades"]
   Runtime --> ThirdPlugins["Third-party gameplay and service plugins"]
   Runtime --> KavTools["KavCraft systems\nsource availability varies"]
+  Runtime --> Radio["KavCraft Radio · custom"]
 ```
 
 ## BentoBox addon design
 
-KavCraftIslandManager and KavCraftUpgrades have Java source and addon descriptors in the reviewed project. They are separate addons layered on BentoBox. Other components have mixed source availability; see [Custom Systems](CUSTOM_SYSTEMS.md). Source/configuration evidence does not establish live compatibility.
+KavCraftIslandManager and KavCraftUpgrades have Java source and addon descriptors in the reviewed backup. They are separate addons layered on BentoBox. Other components have mixed source availability; see [Custom Systems](CUSTOM_SYSTEMS.md).
 
 ## KavCraft Radio
 
-The owner describes KavCraft Radio as a fully custom system: the player links the in-game session with a browser tab, selects a radio channel, and controls playback from the game. Its plugin and supporting service run privately on the VDS. Implementation details are intentionally omitted; this was not independently verified against the VDS.
+The owner confirms that KavCraft Radio is a fully custom system running on the VDS. Players link the in-game session with a browser tab, select a channel, and control playback from the game. The private implementation is not included in this portfolio.
 
-```mermaid
-flowchart LR
-  Player[Player] --> Game["Minecraft game session"]
-  Game --> Custom["KavCraft Radio plugin and service"]
-  Custom --> Browser["Player-linked browser tab"]
-  Player -->|channel and playback controls| Game
-```
 ## Player interaction
 
 ```mermaid
@@ -43,5 +37,5 @@ sequenceDiagram
   Systems->>Skyblock: Use island context where integrated
   Skyblock-->>Systems: Island state or event
   Systems-->>Player: Feature response
-  Note over Systems,Skyblock: Conceptual summary; not a live integration test
+  Note over Systems,Skyblock: Conceptual system view; plugin-level interactions vary
 ```

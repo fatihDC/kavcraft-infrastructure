@@ -11,11 +11,13 @@ This repository is a documentation-only overview. It does not include production
 
 ## What the project includes
 
-KavCraft is built around BentoBox and BSkyBlock, with additional plugins, scripts, and KavCraft-specific addons. The project contains Purpur and Paper artifacts, so the active production build is still unconfirmed. Hosting details, Java runtime, and deployment process are not established in the reviewed materials.
+KavCraft's production server runs on a VDS. A separate backup copy is used for basic maintenance and documentation; it contains more than one server artifact, so the precise production engine build is not listed here. Java runtime and deployment implementation details are kept private.
+
+The system is built around BentoBox and BSkyBlock, with additional plugins, scripts, and KavCraft-specific addons.
 
 ```mermaid
 flowchart TB
-  Player[Player] --> Runtime["Minecraft server environment"]
+  Player[Player] --> Runtime["KavCraft production server · VDS"]
   Runtime --> Bento[BentoBox]
   Bento --> Sky[BSkyBlock]
   Bento --> Addons["Third-party and KavCraft addons"]
@@ -31,16 +33,16 @@ For a closer look, start with [Architecture](docs/ARCHITECTURE.md) or browse the
 - **Mining progression:** the player interface presents 14 personal upgrade entries.
 - **Automated Farmer:** configuration defines a 10-level storage and sales progression.
 - **Spawner and island economy:** project configuration connects active spawner activity with a separate island Öz balance and market.
-- **KavCraft Radio:** a fully custom, KavCraft-owned radio system. Players connect their game session to a browser tab, choose a channel, and control playback in game. Its private implementation currently runs on the VDS and is not included here.
+- **KavCraft Radio:** a fully custom, KavCraft-owned system. Players link the in-game session to a browser tab, choose a channel, and control playback in game. Its private implementation runs on the VDS.
 - **Additional integrations:** mining, fishing, markets, minions, and utility features appear in the project, with varying levels of source availability.
 
-I’ve kept the descriptions at a high level where implementation details or live behavior could not be verified. The [custom systems guide](docs/CUSTOM_SYSTEMS.md) explains those boundaries.
+Some custom implementation details are private or absent from the documentation backup. The [custom systems guide](docs/CUSTOM_SYSTEMS.md) explains what is confirmed and what remains unspecified.
 
 ## Economy and performance
 
 The reviewed files refer to four separate value types: primary money, island Öz, Maden Öz, and KavCoin. Their full relationships are not known, so I describe them separately in the [economy overview](docs/ECONOMY_SYSTEM.md).
 
-The project also includes performance-related configuration and profiling tools. I have not used measured results here, so there are no TPS/MSPT or player-capacity claims. See [Performance](docs/PERFORMANCE.md).
+**VDS load-test result:** KavCraft was tested with 100 concurrent players while maintaining 20 TPS. See [Performance](docs/PERFORMANCE.md) for the scope of that result and the details not included in the public record.
 
 ## Explore the portfolio
 

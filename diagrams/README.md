@@ -1,5 +1,5 @@
 # Editable architecture diagrams
 
-Mermaid sources: `architecture.mmd`, `interaction.mmd`, `economy.mmd`, `mining.mmd`, `rank-evidence.mmd`, and `deployment.mmd`.
+Mermaid sources: `architecture.mmd`, `deployment.mmd`, `economy.mmd`, `interaction.mmd`, `mining.mmd`, and `rank-evidence.mmd`.
 
-The rank diagram marks inheritance as unknown. Deployment stages beyond the local launcher are unverified. Diagrams show documented intent, not runtime test results.
+KavCraft production runs on a VDS. The documented load test reached 100 concurrent players at 20 TPS. The rank diagram marks permission inheritance as unknown; private deployment details are omitted.
