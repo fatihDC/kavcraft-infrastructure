@@ -32,7 +32,7 @@ flowchart TB
 ## Systems I built and configured
 
 - **BentoBox addons:** I developed KavCraftIslandManager and KavCraftUpgrades as addons that extend the island platform.
-- **Mining progression:** I designed a 14-step mining upgrade system.
+- **Mining progression:** I built the system myself, with a 14-step mining-skill path across staged mine areas.
 - **Farmer:** I configured a 10-level storage and sales progression.
 - **Economy:** I built the island-scoped Öz system myself and keep it distinct from primary money, Maden Öz, and KavCoin.
 - **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
