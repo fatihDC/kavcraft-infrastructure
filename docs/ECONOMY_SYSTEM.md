@@ -1,6 +1,6 @@
 # Economy System
 
-I keep four project value types separate in this overview. The project materials do not establish a complete set of exchange paths between them, so I do not imply that one balance can be converted into another.
+I designed and built the island-scoped Öz system myself, connecting spawner activity with an island balance and its own market. I keep it separate from primary money, Maden Öz, and KavCoin. I do not imply that these values are interchangeable.
 
 | Value type | How I describe it |
 |---|---|
