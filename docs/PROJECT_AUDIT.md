@@ -1,39 +1,26 @@
 # Project Audit
 
-## Scope
-
-This is a high-level summary based on a read-only review of the documentation/backup copy plus owner-confirmed VDS information. It is not a security assessment. **Verified** means supported by reviewed files or explicitly confirmed by the owner; **Partially Verified** means some implementation or measurement detail is not in the public record; **Unknown** means evidence was unavailable; **Recommended** describes future work.
+I reviewed my project materials and kept this audit at portfolio level. I use **Verified** for details I confirmed in the project or tested myself, **Partially Verified** when some implementation details are not described here, and **Unknown** when I do not have enough evidence to state a fact.
 
 ## Findings
 
-| Area | Status | Summary |
+| Area | Status | What I can confirm |
 |---|---|---|
-| Production hosting | Verified (owner-confirmed) | KavCraft production runs on a VDS. |
-| Production engine build | Partially Verified | The separate backup contains Purpur and Paper artifacts; exact VDS build is not stated in this public record. |
-| Skyblock | Verified | BentoBox and BSkyBlock configuration/addon artifacts are present in the backup. |
-| Runtime/deployment details | Partially Verified | VDS hosting is confirmed; Java version, deployment tooling, and release workflow are private or undocumented here. |
-| Custom development | Partially Verified | Source exists for KavCraft BentoBox addons and selected tools; other private components are not in the backup. |
-| Economy | Partially Verified | Four distinct value types are referenced; not all ledgers or relationships are public. |
-| Rank model | Unknown | Complete permission inheritance and VIP hierarchy were not established. |
-| Performance | Verified (owner-confirmed) | VDS load test: 100 concurrent players while maintaining 20 TPS. Method and conditions are not included in this record. |
-| KavCraft Radio | Verified (owner-confirmed) | Custom KavCraft system runs on the VDS and provides in-game/browser linking, channel selection, and playback controls. Its implementation is private. |
+| Production hosting | Verified | I run KavCraft production on a VDS. |
+| Active server build | Unknown | I do not identify an active Purpur/Paper build because my project materials do not establish the production build reliably. |
+| Skyblock platform | Verified | I use BentoBox with BSkyBlock. |
+| Custom development | Partially Verified | I developed custom BentoBox addons and other project systems; I keep private implementation code out of this portfolio. |
+| Economy | Partially Verified | I keep four value types distinct: primary money, Island Öz, Maden Öz, and KavCoin. This portfolio does not describe every balance flow or conversion. |
+| Rank hierarchy | Unknown | I do not publish a VIP group hierarchy as a confirmed structure. |
+| Performance | Verified | I tested KavCraft on my VDS with 100 concurrent players while maintaining 20 TPS. |
+| KavCraft Radio | Verified | I built and run my custom game-to-browser radio system on my VDS. |
 
-## Architecture and systems
+## System overview
 
-The production server runs on a VDS. A separate backup copy is used for basic maintenance and documentation; it contains more than one server artifact and does not by itself identify the exact active VDS build. The system is built around BentoBox/BSkyBlock, third-party plugins, KavCraft-specific addons/tools, and scripts.
+I build KavCraft around BentoBox and BSkyBlock, with custom addons, third-party plugins, scripts, and player-facing features. My mining system has 14 upgrade steps, and my Farmer system has 10 levels. I describe the four economy value types separately because I do not claim that they are interchangeable.
 
-The mining interface presents 14 upgrade entries and Farmer configuration has 10 progression levels. The VDS load test and custom radio system are owner-confirmed. Other source/configuration details are described in [Architecture](ARCHITECTURE.md) and [Custom Systems](CUSTOM_SYSTEMS.md).
+See [Architecture](ARCHITECTURE.md), [Custom Systems](CUSTOM_SYSTEMS.md), [Economy](ECONOMY_SYSTEM.md), and [Performance](PERFORMANCE.md) for the details I include in this portfolio.
 
 ## Security and privacy
 
-This portfolio excludes production settings, credentials, access details, databases, player/world data, logs, and transfer snapshots. The separate backup copy contains private operational material and is not a publication source. Specific authentication, network, or credential settings are intentionally not described.
-
-## Performance and deployment
-
-The confirmed VDS load-test result is 100 concurrent players at 20 TPS; see [Performance](PERFORMANCE.md). Detailed VDS release, staging, and rollback procedures are not included in the public record. The exact production engine build and Java runtime are also not stated here.
-
-## Recommended next steps
-
-- Add test duration, workload mix, monitoring method, and hardware context if approved for publication.
-- Confirm the exact VDS software build and Java runtime before listing versions.
-- Keep future public updates free of private settings and access details.
+I keep credentials, access details, production settings, databases, player and world data, logs, and server backups out of the public repository. I do not publish private authentication or network settings.
