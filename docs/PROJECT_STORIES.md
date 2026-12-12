@@ -18,9 +18,9 @@ I designed and built the Öz system myself, end to end. I spent a lot of time ma
 
 ## Mining progression
 
-I designed the mining progression around 14 upgrade steps. I also developed a broader local mining pilot covering mine access, reset behavior, quests, and reward systems. I treated progression, the mine experience, and its supporting menus as connected parts of one player journey rather than isolated features. The 14-step upgrade system is the concise portfolio view; the reset and quest work is a separate development track.
+I designed and built KavCraft's mining system myself. Its core is a 14-step mining-skill progression across staged mine areas. I worked through how access and skill growth fit together so each stage gives players a clear next goal. I also developed supporting components for mine resets, quests, and rewards, expanding the progression beyond the skill path. The public version keeps upgrade names and balance details at a high level.
 
-**Status:** The 14-step progression is documented in the project. The extended reset and quest work is marked as a local pilot.
+**Status:** I built the mining-skill progression and staged areas. My local project notes also track additional reset and quest pilots.
 
 ## Fishing progression
 
