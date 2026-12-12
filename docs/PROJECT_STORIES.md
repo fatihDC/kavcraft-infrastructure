@@ -22,6 +22,8 @@ I designed and built KavCraft's mining system myself. Its core is a 14-step mini
 
 **Status:** I built the mining-skill progression and staged areas. My local project notes also track additional reset and quest pilots.
 
+**Screenshots:** [Open the mining gallery](MINING_GALLERY.md).
+
 ## Fishing progression
 
 I wanted fishing to feel like its own progression system, so I developed a local pilot with more than a single catch action. The source covers a fishing minigame, player progression, rod upgrades and perks, catch and reward handling, records, and competition features. I split the work into focused components so I could refine the gameplay loop and its rewards independently. This project shows the kind of player-facing system I like building: a familiar activity with a deeper reason to keep playing.

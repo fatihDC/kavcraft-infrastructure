@@ -39,6 +39,12 @@ flowchart TB
 - **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
 - **KavCraft Radio:** I built the system end to end, including its plugin, infrastructure, and service layer. Players pair their in-game account with a browser tab, choose a channel, and control playback in game. I run it on my VDS.
 
+## Mining system preview
+
+![KavCraft mining area overview](assets/mining/01-maden-alani-genel.png)
+
+I designed mining as a progression across staged mine areas. [Browse the mining screenshots](docs/MINING_GALLERY.md) to see the atlas, skill interfaces, and ore storage.
+
 ## Performance
 
 I tested KavCraft on my production VDS with **100 concurrent players while maintaining 20 TPS**.
