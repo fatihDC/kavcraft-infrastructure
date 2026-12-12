@@ -6,7 +6,7 @@ I built KavCraft by extending established plugins where it made sense and creati
 
 ## Island management
 
-I developed KavCraftIslandManager as a BentoBox addon to bring common island tasks into a more cohesive player experience. The addon brings together island information, member actions, welcome messages, visual preferences, and safety and utility features. I designed it to build on BentoBox's island identity and permission model instead of creating a parallel system. That made integration a central part of the work: each player-facing feature had to respect the island and its existing protection rules.
+I developed two BentoBox addons: KavCraftIslandManager and KavCraftUpgrades. The first brings island information, member actions, welcome messages, visual preferences, and safety and utility features into a cohesive player experience. The second adds an island upgrade and progression layer. I designed both to build on BentoBox's island identity and permission model instead of creating parallel systems. That made integration a central part of the work: each feature had to respect the island and its existing protection rules.
 
 **Status:** Java source is present in my local project.
 
@@ -42,7 +42,7 @@ I developed a categorized Java market for KavCraft and connected it to the serve
 
 ## SmartSpawner and Farmer integration
 
-I worked on connecting spawner output with Farmer storage so the two systems could support the same island gameplay loop. A key part of the integration was deciding how items should behave when storage could not accept more, rather than letting output disappear silently. I also kept this item flow distinct from Öz: one concerns produced goods, the other is an island currency. I describe my work here as integration between customized plugin builds, without claiming source code I do not have.
+I configured Farmer as a 10-level storage and sales progression, then worked on connecting spawner output with Farmer storage so the two systems could support the same island gameplay loop. A key part of the integration was deciding how items should behave when storage could not accept more, rather than letting output disappear silently. I also kept this item flow distinct from Öz: one concerns produced goods, the other is an island currency. I describe my work here as integration between customized plugin builds, without claiming source code I do not have.
 
 **Status:** The integration is documented in the local project notes.
 
