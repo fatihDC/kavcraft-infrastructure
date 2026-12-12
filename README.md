@@ -33,6 +33,7 @@ flowchart TB
 
 - **BentoBox addons:** I developed KavCraftIslandManager and KavCraftUpgrades as addons that extend the island platform.
 - **Mining progression:** I built the system myself, with a 14-step mining-skill path across staged mine areas.
+- **Dörtyol:** I built a four-route warp from the main spawn to forest, ice, volcano, and desert islands, each with a different mob challenge.
 - **Farmer:** I configured a 10-level storage and sales progression.
 - **Economy:** I built the island-scoped Öz system myself and keep it distinct from primary money, Maden Öz, and KavCoin.
 - **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
