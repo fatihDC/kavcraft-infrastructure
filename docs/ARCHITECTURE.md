@@ -19,6 +19,17 @@ flowchart TB
 
 KavCraftIslandManager and KavCraftUpgrades have Java source and addon descriptors in the reviewed project. They are separate addons layered on BentoBox. Other components have mixed source availability; see [Custom Systems](CUSTOM_SYSTEMS.md). Source/configuration evidence does not establish live compatibility.
 
+## KavCraft Radio
+
+The owner describes KavCraft Radio as a fully custom system: the player links the in-game session with a browser tab, selects a radio channel, and controls playback from the game. Its plugin and supporting service run privately on the VDS. Implementation details are intentionally omitted; this was not independently verified against the VDS.
+
+```mermaid
+flowchart LR
+  Player[Player] --> Game["Minecraft game session"]
+  Game --> Custom["KavCraft Radio plugin and service"]
+  Custom --> Browser["Player-linked browser tab"]
+  Player -->|channel and playback controls| Game
+```
 ## Player interaction
 
 ```mermaid

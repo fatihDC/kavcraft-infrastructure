@@ -23,6 +23,9 @@ Farmer configuration defines a 10-level storage and sales progression. Exact cap
 
 SmartSpawner configuration and related menus connect spawner activity to an island-scoped Öz balance and market. Full implementation and live behavior have not been independently tested.
 
+## KavCraft Radio
+
+KavCraft Radio is an end-to-end, KavCraft-owned system, including its plugin, infrastructure, and service layer. A player links the in-game session to a browser tab, then selects channels and controls playback in game. The current implementation runs on the VDS; its source and operational details are private and are not part of this portfolio. This description is based on the owner's account; the VDS implementation was not independently inspected or tested.
 ## Other components
 
 The source project also contains custom-named components associated with fishing, mining, markets, minions, storage, and plugin bridges. Several are binary-only or have incomplete source in the reviewed folders. Their names alone are not treated as proof of implementation, and they are not claimed as source-authored software.

@@ -31,6 +31,7 @@ For a closer look, start with [Architecture](docs/ARCHITECTURE.md) or browse the
 - **Mining progression:** the player interface presents 14 personal upgrade entries.
 - **Automated Farmer:** configuration defines a 10-level storage and sales progression.
 - **Spawner and island economy:** project configuration connects active spawner activity with a separate island Öz balance and market.
+- **KavCraft Radio:** a fully custom, KavCraft-owned radio system. Players connect their game session to a browser tab, choose a channel, and control playback in game. Its private implementation currently runs on the VDS and is not included here.
 - **Additional integrations:** mining, fishing, markets, minions, and utility features appear in the project, with varying levels of source availability.
 
 I’ve kept the descriptions at a high level where implementation details or live behavior could not be verified. The [custom systems guide](docs/CUSTOM_SYSTEMS.md) explains those boundaries.

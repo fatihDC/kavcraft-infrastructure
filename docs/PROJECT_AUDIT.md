@@ -23,6 +23,9 @@ The project is a customized Skyblock environment built around BentoBox/BSkyBlock
 
 The mining interface presents 14 upgrade entries; Farmer configuration has 10 progression levels. These counts describe reviewed configuration, not a live test. Exact prices, formulas, coordinates, version builds, and operational settings are intentionally omitted from this public summary.
 
+## Owner-reported system
+
+**KavCraft Radio — Partially Verified:** The owner reports a fully custom system running on the VDS, with in-game/browser session linking, channel selection, and playback controls. Its implementation is proprietary and was not present in the reviewed local source, so it is documented as owner-reported rather than independently verified.
 ## Security and privacy
 
 This portfolio excludes production settings, credentials, access details, databases, player/world data, logs, and transfer snapshots. The source workspace contains private operational material and is not a publication source. This document intentionally does not describe specific authentication, network, or credential settings.

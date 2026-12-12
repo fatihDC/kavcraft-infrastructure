@@ -1,13 +1,11 @@
 sequenceDiagram
   actor Player
-  participant UI as Menus / Skript
-  participant Plugin as Plugins
-  participant API as LuckPerms / Vault APIs
-  participant Island as BentoBox / BSkyBlock
-  Player->>UI: Open configured menu or command
-  UI->>Plugin: Execute configured action
-  Plugin->>API: Permission or money API where configured
-  Plugin->>Island: Island state where integrated
-  Island-->>Plugin: Island context/events
-  Plugin-->>Player: Response or progression result
-  Note over Plugin,Island: Intended integration; live validation not performed
+  participant Game as Minecraft game session
+  participant Radio as KavCraft Radio plugin/service
+  participant Browser as Player-linked browser tab
+  Player->>Game: Link session to browser tab
+  Game->>Radio: Establish player radio session
+  Player->>Game: Select channel or toggle playback
+  Game->>Radio: Apply player controls
+  Radio->>Browser: Deliver selected audio
+  Note over Radio,Browser: Owner-reported VDS implementation; not independently tested
