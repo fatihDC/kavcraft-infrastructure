@@ -1,11 +1,10 @@
 sequenceDiagram
   actor Player
-  participant Game as Minecraft game session
-  participant Radio as KavCraft Radio plugin/service
+  participant Game as Minecraft game
+  participant Radio as My KavCraft Radio system
   participant Browser as Player-linked browser tab
-  Player->>Game: Link session to browser tab
-  Game->>Radio: Establish player radio session
-  Player->>Game: Select channel or toggle playback
-  Game->>Radio: Apply player controls
-  Radio->>Browser: Deliver selected audio
-  Note over Radio,Browser: VDS implementation as confirmed by the owner
+  Player->>Game: Open the in-game radio link
+  Game->>Radio: Pair the account with a browser session
+  Player->>Game: Choose a channel or toggle playback
+  Game->>Radio: Apply the player's selection
+  Radio->>Browser: Play the selected channel
