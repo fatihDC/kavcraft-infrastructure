@@ -1,5 +1,9 @@
-# Editable architecture diagrams
+# System diagrams
 
-Mermaid sources: `architecture.mmd`, `deployment.mmd`, `economy.mmd`, `interaction.mmd`, `mining.mmd`, and `rank-evidence.mmd`.
+I keep these Mermaid diagrams high-level so they explain the project without exposing private implementation or access details.
 
-KavCraft production runs on a VDS. The documented load test reached 100 concurrent players at 20 TPS. The rank diagram marks permission inheritance as unknown; private deployment details are omitted.
+- `architecture.mmd` — main server and addon layout
+- `deployment.mmd` — VDS and load-test overview
+- `economy.mmd` — the four separate value types
+- `interaction.mmd` — player interaction with KavCraft Radio
+- `mining.mmd` — the 14-step mining progression
