@@ -30,9 +30,7 @@ I designed and built KavCraft's mining system myself. Its core is a 14-step mini
 
 I wanted fishing to feel like its own progression system, so I developed a local pilot with more than a single catch action. The source covers a fishing minigame, player progression, rod upgrades and perks, catch and reward handling, records, and competition features. I split the work into focused components so I could refine the gameplay loop and its rewards independently. This project shows the kind of player-facing system I like building: a familiar activity with a deeper reason to keep playing.
 
-**Status:** VDS-confirmed; I run the custom miner and fisher roles and their fuel flow on KavCraft.
-
-**Screenshots:** [Open the minion gallery](MINION_GALLERY.md).
+**Status:** Local pilot; Java source for this progression system is present in my local project.
 
 ## Minion integrations
 
@@ -61,6 +59,7 @@ I built KavCraft Radio end to end: its plugin, infrastructure, and service layer
 **Status:** VDS-confirmed; implementation code stays private.
 
 **Screenshots:** [Open the radio gallery](RADIO_GALLERY.md).
+
 ## Dörtyol — four-island combat route
 
 I shaped Dörtyol as a combat route around the main spawn, connecting it with four surrounding islands where the challenge changes from route to route. The mob system is built on a third-party plugin; my work is the KavCraft-specific layer on top of it. I added around 30 mob variants and customized their effects and hit behavior to give encounters their own character. That let me create more variety in the routes while building on an existing mob framework, rather than presenting the underlying plugin as my own.

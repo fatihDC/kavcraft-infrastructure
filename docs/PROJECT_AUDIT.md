@@ -19,7 +19,7 @@ I reviewed my project materials and kept this audit at portfolio level. I use **
 
 I build KavCraft around BentoBox and BSkyBlock, with custom addons, third-party plugins, scripts, and player-facing features. My mining system has 14 upgrade steps, and my Farmer system has 10 levels. I describe the four economy value types separately because I do not claim that they are interchangeable.
 
-See [Architecture](ARCHITECTURE.md), [Custom Systems](CUSTOM_SYSTEMS.md), [Economy](ECONOMY_SYSTEM.md), and [Performance](PERFORMANCE.md) for the details I include in this portfolio.
+See [Architecture](ARCHITECTURE.md), [Custom Systems](CUSTOM_SYSTEMS.md), [Economy](ECONOMY_SYSTEM.md) for the details I include in this portfolio.
 
 ## Security and privacy
 

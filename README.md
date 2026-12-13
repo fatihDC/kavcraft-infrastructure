@@ -81,7 +81,6 @@ I tested KavCraft on my production VDS with **100 concurrent players while maint
 - [Öz economy screenshots](docs/OZ_ECONOMY_GALLERY.md)
 - [Custom systems](docs/CUSTOM_SYSTEMS.md)
 - [Project stories](docs/PROJECT_STORIES.md)
-- [Performance](docs/PERFORMANCE.md)
 - [Minion screenshots](docs/MINION_GALLERY.md)
 - [KavCraft Radio screenshots](docs/RADIO_GALLERY.md)
 - [LinkedIn summary](docs/LINKEDIN.md)

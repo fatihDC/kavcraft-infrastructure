@@ -1,3 +1,5 @@
 # Portfolio assets
 
-No screenshots or server images were available with verified publication rights, so none were copied. Add only original or explicitly licensed visuals after checking them for player names, coordinates, UI chat, endpoints, and other private details.
+This folder contains reviewed screenshots of KavCraft's player-facing systems: mining, minions, Dörtyol, the Öz economy, and KavCraft Radio.
+
+I check portfolio images for player identifiers, chat, private locations, endpoints, and account details before including them. This repository contains selected visuals and documentation, not server files, configuration, databases, or player records.
