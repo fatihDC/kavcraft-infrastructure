@@ -1,8 +1,6 @@
-# Dörtyol Gallery
+# Dörtyol
 
-I shaped Dörtyol into a four-island combat route around the main spawn. A third-party plugin provides the mob framework; I added around 30 KavCraft-specific mob variants and customized their effects and hit behavior across different difficulty levels.
-
-These screenshots show the island layout and a sample encounter. The underlying mob plugin is third-party; this portfolio describes my custom content and configuration on top of it.
+Dörtyol connects the main spawn with four nearby islands. Each route has its own mob challenge. I use a third-party plugin for the base mob system, then add KavCraft-specific effects, hit behavior, and around 30 mob variants.
 
 ## Island overview
 

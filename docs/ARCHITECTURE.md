@@ -1,6 +1,6 @@
 # Architecture
 
-I run KavCraft production on Purpur 26.2 (build 2612) on a VDS. BentoBox and BSkyBlock form the island foundation; I build on top of them with my own addons, third-party plugins, and custom gameplay systems.
+KavCraft runs on Purpur 26.2 (build 2612) on my VDS. BentoBox and BSkyBlock handle islands. My addons, other plugins, and scripts add the rest of the gameplay.
 
 ```mermaid
 flowchart TB
@@ -20,13 +20,13 @@ flowchart TB
   InGame -->|Channel, playback and volume| Radio
 ```
 
-## BentoBox addon design
+## BentoBox addons
 
-I developed KavCraftIslandManager and KavCraftUpgrades as separate BentoBox addons. They extend the island layer rather than replacing BentoBox or BSkyBlock. I keep their source code outside this documentation-only portfolio.
+I built KavCraftIslandManager and KavCraftUpgrades as separate BentoBox addons. They add island features and upgrades while using BentoBox's island and permission handling.
 
 ## KavCraft Radio
 
-I built KavCraft Radio end to end: its plugin, infrastructure, and service layer. I designed `/radyo` to generate a player-specific link that opens the browser player in the background. The page shows the linked player’s in-game name and rank and plays the selected station; players can change channels, start or stop playback, and adjust volume from inside the game without switching tabs. I run the service on my VDS and keep the private link format and implementation out of this portfolio.
+I built KavCraft Radio's plugin and service myself. Players use /radyo to get a link for their account; it opens in a background browser tab and shows their in-game name and rank. The audio plays in the browser, but players choose channels and control playback and volume from in-game menus.
 
 ```mermaid
 sequenceDiagram
@@ -45,7 +45,9 @@ sequenceDiagram
   Radio-->>Browser: Update selected audio
 ```
 
-## Player interaction
+## Other interactions
+
+Menus and commands pass actions to my plugins. When a feature needs island information, it uses BentoBox and BSkyBlock.
 
 ```mermaid
 sequenceDiagram
@@ -55,9 +57,7 @@ sequenceDiagram
   participant Skyblock as BentoBox / BSkyBlock
   Player->>UI: Use a configured feature
   UI->>Systems: Invoke the feature
-  Systems->>Skyblock: Use island context where relevant
+  Systems->>Skyblock: Use island context where needed
   Skyblock-->>Systems: Return island state or event
   Systems-->>Player: Show the result
 ```
-
-The diagram shows the general layout; individual features use the parts they need.

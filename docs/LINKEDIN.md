@@ -1,13 +1,13 @@
-# KavCraft — My Infrastructure and Systems Project
+# KavCraft — My Minecraft Skyblock project
 
-I build and run KavCraft, my Minecraft Skyblock project on a VDS. I work on the infrastructure and player-facing systems that bring the server together, including BentoBox and BSkyBlock addons, my 14-step mining-skill progression across staged mine areas, a 10-level Farmer system, and my own island-scoped Öz economy.
+I run KavCraft, a Minecraft Skyblock server on Purpur 26.2 (build 2612) and a VDS. Over time I've built and customized many of the systems behind it: BentoBox addons, a 14-step mining path, a 10-level Farmer setup, and several separate economy systems.
 
-I built my Öz system as a shared island economy: each spawner type credits the island with its own hourly output, and the island owner can spend that balance in the Öz Market.
+One feature I'm especially proud of is Öz. Spawners add Öz to their island's shared balance at different hourly rates, and the island owner can spend it in the Öz Market. Öz is separate from primary money, Maden Öz, and KavCoin; each has its own market or trade flow.
 
-At the main spawn, I shaped Dörtyol into a four-island combat route with challenges at different difficulty levels. Using a third-party mob plugin as the foundation, I added around 30 KavCraft-specific mob variants and customized their effects and hit behavior. I built KavCraft Radio end to end too, including its plugin, infrastructure, and service layer. I designed `/radyo` to generate a player-specific link that opens the browser player in the background and displays the linked player’s in-game name and rank. Players change channels, start or stop playback, and adjust volume in game without switching tabs.
+Dörtyol is a four-island combat route around the main spawn. I built on a third-party mob plugin and added around 30 mob variants with custom effects and hit behavior.
 
-I also extended an existing minion platform with two custom role loops: a miner that creates a 3×3 excavation area and a fisher that works from a dedicated pool. I built a fuel interface for their work cycle as well.
+I also built KavCraft Radio, including its plugin and service. Players use /radyo to open a personal browser link in the background. The page shows their in-game name and rank, while channel, playback, and volume controls stay in the game.
 
-I tested KavCraft on my VDS with 100 concurrent players while maintaining 20 TPS. Building the project has given me hands-on experience with Java addon development, plugin integration, scripting, system design, server operations, and technical documentation.
+I customized an existing minion plugin too: the miner works on a 3×3 platform, the fisher has its own pool, and both use my fuel system. I tested KavCraft with 100 concurrent players while keeping 20 TPS on my VDS.
 
-**Skills:** Java plugin development, Minecraft server administration, BentoBox addon development, scripting, API integration, progression and economy design, infrastructure operations, and technical writing.
+KavCraft has been a hands-on way for me to learn and build with Java, BentoBox, Skript, plugin integrations, gameplay systems, and server operations.

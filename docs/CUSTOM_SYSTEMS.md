@@ -1,13 +1,11 @@
-# Custom Systems
+# Custom systems
 
-For the first-person project stories and each system's verification status, see [Selected Project Stories](PROJECT_STORIES.md).
+For the stories behind each feature, see [Project Stories](PROJECT_STORIES.md). These galleries show what they look like in game:
 
-## Screenshots
-
-- [Mining progression](MINING_GALLERY.md)
-- [Custom minion roles](MINION_GALLERY.md)
-- [Dörtyol combat route](DORTYOL_GALLERY.md)
-- [Island Öz economy](OZ_ECONOMY_GALLERY.md)
+- [Mining](MINING_GALLERY.md)
+- [Minions](MINION_GALLERY.md)
+- [Dörtyol](DORTYOL_GALLERY.md)
+- [Öz economy](OZ_ECONOMY_GALLERY.md)
 - [KavCraft Radio](RADIO_GALLERY.md)
 
-I keep private source code, server configuration, and operational details out of this portfolio.
+I don't include private source code, server settings, or account details here.

@@ -1,6 +1,6 @@
-# KavCraft Mining System — Screenshots
+# Mining screenshots
 
-These images show the mining area and the player-facing progression interfaces. I prepared the screenshots for public sharing by removing the account sidebar and cropping exact upgrade costs from the skill views.
+These screenshots show the mines and the menus players use. I cropped out account details and exact skill costs before sharing them.
 
 ## Mining area
 
@@ -20,6 +20,6 @@ These images show the mining area and the player-facing progression interfaces. 
 
 ![Jeodezi skill details and progression](../assets/mining/05-madenci-skill-jeodezi.png)
 
-## Ore storage interface
+## Ore storage
 
 ![Ore cube interface showing capacity and collection behavior](../assets/mining/06-cevher-kupu-arayuzu.png)

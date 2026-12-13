@@ -1,69 +1,69 @@
-# Selected Project Stories
+# Project stories
 
-I built KavCraft by extending established plugins where it made sense and creating custom systems around the server's needs. These stories focus on my work and keep the public description at a high level.
+KavCraft is where I build and customize the Skyblock features I want to play with. I use existing plugins when they fit and add my own addons or systems around them. I note what runs on the VDS and what is still a local pilot.
 
-**Status guide:** VDS-confirmed means I have confirmed the feature on the production VDS. Source-backed means Java source is present in my local project. Local pilot means I developed the feature in the local project; I do not use that label to imply it is running on the VDS.
+**Status notes:** **VDS-confirmed** means the feature runs on my server. **Source-backed** means I have the Java source in my project. **Local pilot** means I built it locally but haven't confirmed it on the VDS.
 
 ## Island management
 
-I developed two BentoBox addons: KavCraftIslandManager and KavCraftUpgrades. The first brings island information, member actions, welcome messages, visual preferences, and safety and utility features into a cohesive player experience. The second adds an island upgrade and progression layer. I designed both to build on BentoBox's island identity and permission model instead of creating parallel systems. That made integration a central part of the work: each feature had to respect the island and its existing protection rules.
+I built two BentoBox addons: KavCraftIslandManager and KavCraftUpgrades. One adds island info, member actions, welcome messages, visual options, and utility features. The other adds island upgrades. Both use BentoBox's island and permission handling rather than keeping a separate copy of island data.
 
-**Status:** Java source is present in my local project.
+**Status:** Java source is in my project.
 
 ## Öz — my island economy
 
-I designed and built the Öz system myself, end to end. Each spawner type credits its own hourly Öz output directly to the shared island balance, and the island owner can spend that balance in the Öz Market. I tied the flow to island identity so production and spending stay with the right island. I tested the hourly payout, ownership, and spending flow extensively and found no issues in the tested paths. I keep Öz separate from primary money, Maden Öz, and KavCoin, each of which has its own market or trade flow. The gallery shows one example spawner rate; I keep the full rate table, prices, and internal calculations private.
+I built Öz myself. Each spawner type adds its own hourly amount to the shared island balance, and the island owner can spend it in the Öz Market. I tied payouts and purchases to the island, so the balance stays with the right island. I've tested that flow extensively and haven't found bugs in the paths I've tested.
 
-**Status:** Custom system developed by me; detailed implementation stays private.
+Öz is separate from primary money, Maden Öz, and KavCoin. Each has its own market or trade flow. The screenshots show one spawner's hourly rate; the full rate table, prices, and balancing details stay private.
+
+**Status:** My own system; full implementation details aren't public.
 
 **Screenshots:** [Open the Öz economy gallery](OZ_ECONOMY_GALLERY.md).
 
 ## Mining progression
 
-I designed and built KavCraft's mining system myself. Its core is a 14-step mining-skill progression across staged mine areas. I worked through how access and skill growth fit together so each stage gives players a clear next goal. I also developed supporting components for mine resets, quests, and rewards, expanding the progression beyond the skill path. The public version keeps upgrade names and balance details at a high level.
+I built a 14-step mining-skill path through staged mine areas. I designed the access and upgrade flow so players always have a next goal. I also worked on mine resets, quests, and rewards; some of that work is still in local pilots. The public screenshots don't show exact skill costs.
 
-**Status:** I built the mining-skill progression and staged areas. My local project notes also track additional reset and quest pilots.
+**Status:** I built the skill path and staged areas. Reset and quest work is still tracked in my local project.
 
 **Screenshots:** [Open the mining gallery](MINING_GALLERY.md).
 
 ## Fishing progression
 
-I wanted fishing to feel like its own progression system, so I developed a local pilot with more than a single catch action. The source covers a fishing minigame, player progression, rod upgrades and perks, catch and reward handling, records, and competition features. I split the work into focused components so I could refine the gameplay loop and its rewards independently. This project shows the kind of player-facing system I like building: a familiar activity with a deeper reason to keep playing.
+I started this as a local pilot to give fishing more to do than just wait for a catch. It includes a minigame, player progression, rod upgrades and perks, catch and reward handling, records, and competition features. I split the work into separate parts so I could tune the minigame and rewards more easily.
 
-**Status:** Local pilot; Java source for this progression system is present in my local project.
+**Status:** Local pilot; Java source is in my project.
 
 ## Minion integrations
 
-I extended an existing minion platform with two role-specific gameplay loops. My miner minion creates a 3×3 automatic excavation platform, while my fisher minion works with a dedicated integrated fishing pool. I also built a custom fuel flow: players can add coal, see the remaining runtime, and reclaim unused fuel; when storage is full, the minion keeps its remaining work time instead of consuming fuel. I connected these behaviors with the wider island item and progression flow. My contribution is the custom logic and integration around the existing platform, not authorship of its base plugin.
+I customized a third-party minion plugin for two KavCraft roles. The miner works on a 3×3 excavation platform; the fisher uses its own pool. I added a coal-fuel menu that shows the remaining runtime, lets players reclaim unused fuel, and stops consuming fuel while storage is full.
 
-**Status:** VDS-confirmed; I run the custom miner and fisher roles and their fuel flow on KavCraft.
+These roles and the fuel flow run on my VDS. The base minion plugin is third-party; my work is the custom behavior around it.
 
 **Screenshots:** [Open the minion gallery](MINION_GALLERY.md).
 
-## Markets and currency features
+## Markets and currencies
 
-I developed a categorized Java market for KavCraft and connected it to the server's economy provider. I also worked on separate market and KavCoin components in the local project. I kept these features distinct from the Öz ledger so each system has a clear role in the wider economy. I describe the components for which I have source separately from customized plugin builds whose underlying source is not part of this portfolio.
+I built a Java market with categories and connected it to the server's economy provider. I also have separate market and KavCoin components in my local project. Some custom plugin JARs don't have source available, so I describe my changes to them separately from the Java systems I built.
 
-**Status:** The market has source in my local project; related components include local pilot work.
+**Status:** The Java market has source in my project; related components include local pilot work.
 
-## SmartSpawner and Farmer integration
+## Farmer and SmartSpawner
 
-I configured Farmer as a 10-level storage and sales progression, then worked on connecting spawner output with Farmer storage so the two systems could support the same island gameplay loop. A key part of the integration was deciding how items should behave when storage could not accept more, rather than letting output disappear silently. I also kept this item flow distinct from Öz: one concerns produced goods, the other is an island currency. I describe my work here as integration between customized plugin builds, without claiming source code I do not have.
+I set up Farmer as a 10-level storage and sales progression. I also worked on sending spawner output to Farmer storage and handling full storage so items don't disappear without a trace. This is an item flow, separate from Öz, which is a currency.
 
-**Status:** The integration is documented in the local project notes.
+**Status:** I have this integration in my project notes.
 
 ## KavCraft Radio
 
-I built KavCraft Radio end to end: its plugin, infrastructure, and service layer. I designed `/radyo` to generate a player-specific link that opens the browser player in the background. The page shows the linked player’s in-game name and rank and plays the selected station; players can change channels, start or stop playback, and adjust volume from inside the game without switching tabs. I run the service on my VDS and keep the private link format and implementation out of this portfolio.
-
-**Status:** VDS-confirmed; implementation code stays private.
+I built KavCraft Radio's plugin and service myself and run them on my VDS. Players use /radyo to get a personal link that opens the radio page in the background. The page shows the player's in-game name and rank; channel and volume controls stay in the game.
 
 **Screenshots:** [Open the radio gallery](RADIO_GALLERY.md).
 
 ## Dörtyol — four-island combat route
 
-I shaped Dörtyol as a combat route around the main spawn, connecting it with four surrounding islands where the challenge changes from route to route. The mob system is built on a third-party plugin; my work is the KavCraft-specific layer on top of it. I added around 30 mob variants and customized their effects and hit behavior to give encounters their own character. That let me create more variety in the routes while building on an existing mob framework, rather than presenting the underlying plugin as my own.
+Dörtyol connects the main spawn with four islands and mobs at different difficulty levels. I use a third-party plugin for the mob framework, then add around 30 KavCraft-specific mob variants with custom effects and hit behavior. The base plugin isn't mine; the mob setups and effects are my additions.
 
-**Status:** VDS-confirmed; the mob framework is third-party, and my contribution is its KavCraft-specific content and customization.
+**Status:** VDS-confirmed.
 
 **Screenshots:** [Open the Dörtyol gallery](DORTYOL_GALLERY.md).

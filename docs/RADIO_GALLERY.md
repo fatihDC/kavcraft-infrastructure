@@ -1,8 +1,8 @@
-# KavCraft Radio — Screenshots
+# KavCraft Radio screenshots
 
-I built KavCraft Radio as a complete player flow around my own plugin, infrastructure, and service. The in-game `/radyo` command creates a player-specific link that opens KavCraft Radio in a background browser tab. The page shows the linked player’s in-game name and rank and provides the selected station’s audio. Players can change channels, start or stop playback, and adjust volume from the game without switching tabs.
+I built the plugin and service behind KavCraft Radio. Players use /radyo to open a personal link in a background browser tab. The page shows their in-game name and rank and plays the selected station. They can change channels and control playback and volume from the game without switching tabs.
 
-I keep generated links, account details, and private implementation out of this gallery.
+I don't include generated links or account details here.
 
 ## Browser player
 

@@ -1,13 +1,13 @@
-# Economy System
+# Economy system
 
-I keep four value types distinct in this overview: primary money, island Öz, Maden Öz, and KavCoin. Each has its own market or trade flow. I do not combine them into one balance or imply that every value can be exchanged for another.
+KavCraft has four separate value systems: primary money, island Öz, Maden Öz, and KavCoin. Each has its own market or trade flow. I keep their balances separate; this page doesn't claim that every value can be exchanged for another.
 
-| Value type | How I describe it |
+| Value | What it is used for |
 |---|---|
-| Primary money | The main economy value used by configured sales and market features. |
-| Island Öz | An island-scoped value associated with spawner and island-market features. |
-| Maden Öz | A value referenced by mining progression costs. |
-| KavCoin | A separate value referenced by configured rewards. |
+| Primary money | The main currency for configured sales and markets. |
+| Island Öz | Spawner output credited to the island balance and spent in the Öz Market. |
+| Maden Öz | Used by mining progression costs. |
+| KavCoin | Referenced by configured rewards. |
 
 ```mermaid
 flowchart LR
@@ -19,10 +19,10 @@ flowchart LR
   KavCraft --> KavCoin["KavCoin"]
 ```
 
-I keep detailed balances, player records, prices, and balancing formulas private. The diagram names the value types only; it does not show conversion or exchange relationships.
+The diagram shows the four values and the Öz flow. It doesn't list live balances, player records, prices, or a conversion table.
 
-## Island Öz flow
+## Island Öz
 
-I credit spawner-specific hourly Öz output directly to the shared island balance. The island owner can spend it in the Öz Market. I tested the payout and spending flow extensively. The gallery shows one example spawner's hourly rate; I keep the complete rate table, current balances, and internal calculations private.
+Each spawner type adds Öz to its island's shared balance over time. The island owner can spend it in the Öz Market. I've tested the payout and purchase flow extensively. The gallery shows one example rate; the full rate table and balancing details stay private.
 
 **Screenshots:** [Open the Öz economy gallery](OZ_ECONOMY_GALLERY.md).
