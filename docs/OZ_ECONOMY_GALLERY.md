@@ -2,11 +2,11 @@
 
 I built the Öz flow as an island-level economy integration. Each spawner type credits Öz to its island’s shared balance at a different hourly rate, and the island owner can spend the balance in the Öz Market. I tested the payout and spending flow extensively.
 
-I keep exact per-spawner rates, current balances, and internal calculations out of the public portfolio. The images crop the live rate, current balance, and account sidebar.
+The spawner screenshot shows one example's Öz-per-hour rate while keeping the player sidebar, live island balance, and warning text out of the crop. I do not publish the complete per-spawner rate table, prices, or internal calculations.
 
 ## Spawner output
 
-![Spawner details with the exact hourly Öz rate cropped out](../assets/economy/01-spawner-oz.png)
+![Spawner details showing an example hourly Öz rate, with account details cropped](../assets/economy/01-spawner-oz.png)
 
 ## Shared island balance and market
 

@@ -23,6 +23,6 @@ I keep detailed balances, player records, prices, and balancing formulas private
 
 ## Island Öz flow
 
-I credit spawner-specific hourly Öz output directly to the shared island balance. The island owner can spend it in the Öz Market. I tested the payout and spending flow extensively. I keep exact per-spawner rates, current balances, and internal calculations private.
+I credit spawner-specific hourly Öz output directly to the shared island balance. The island owner can spend it in the Öz Market. I tested the payout and spending flow extensively. The gallery shows one example spawner's hourly rate; I keep the complete rate table, current balances, and internal calculations private.
 
 **Screenshots:** [Open the Öz economy gallery](OZ_ECONOMY_GALLERY.md).
