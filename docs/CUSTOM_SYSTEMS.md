@@ -7,3 +7,5 @@ I keep private source code, server configuration, and operational details out of
 For screenshots of my custom minion roles and fuel flow, see the [Minion gallery](MINION_GALLERY.md).
 
 For a visual look at my island Öz flow, see the [Öz economy gallery](OZ_ECONOMY_GALLERY.md).
+
+For screenshots of the Dörtyol islands and custom mob encounters, see the [Dörtyol gallery](DORTYOL_GALLERY.md).

@@ -61,8 +61,10 @@ I built KavCraft Radio end to end: its plugin, infrastructure, and service layer
 **Status:** VDS-confirmed; implementation code stays private.
 
 **Screenshots:** [Open the radio gallery](RADIO_GALLERY.md).
-## Dörtyol — four-route spawn hub
+## Dörtyol — four-island combat route
 
-I built Dörtyol as a custom warp around my main spawn island. From one central point, players can choose four themed islands: forest, ice, volcano, and desert. I matched each route with a different mob challenge so the hub gives players a choice of difficulty, not just a shortcut between places. I designed the routes to make the surrounding areas feel like distinct parts of the same world. The public portfolio leaves exact locations and detailed mob behavior out.
+I shaped Dörtyol as a combat route around the main spawn, connecting it with four surrounding islands where the challenge changes from route to route. The mob system is built on a third-party plugin; my work is the KavCraft-specific layer on top of it. I added around 30 mob variants and customized their effects and hit behavior to give encounters their own character. That let me create more variety in the routes while building on an existing mob framework, rather than presenting the underlying plugin as my own.
 
-**Status:** I use the four-route setup in game, and the local gate script contains all four route labels.
+**Status:** VDS-confirmed; the mob framework is third-party, and my contribution is its KavCraft-specific content and customization.
+
+**Screenshots:** [Open the Dörtyol gallery](DORTYOL_GALLERY.md).

@@ -38,7 +38,7 @@ flowchart TB
 
 - **BentoBox addons:** I developed KavCraftIslandManager and KavCraftUpgrades as addons that extend the island platform.
 - **Mining progression:** I built the system myself, with a 14-step mining-skill path across staged mine areas.
-- **Dörtyol:** I built a four-route warp from the main spawn to forest, ice, volcano, and desert islands, each with a different mob challenge.
+- **Dörtyol:** I shaped a four-island combat route around the main spawn. On top of an existing third-party mob plugin, I added around 30 KavCraft-specific mob variants with custom effects and hit behaviors across different difficulty levels. [See the screenshots](docs/DORTYOL_GALLERY.md).
 - **Farmer:** I configured a 10-level storage and sales progression.
 - **Minion roles:** I extended an existing minion platform with a miner that creates a 3×3 automatic excavation platform and a fisher with a dedicated fishing pool. I also built a custom coal-fuel flow. [See the screenshots](docs/MINION_GALLERY.md).
 - **Economy:** I built Öz as a shared island balance. Spawner-specific hourly production is credited directly to the island, and the island owner can spend it in the Öz Market. I keep Öz separate from primary money, Maden Öz, and KavCoin.
@@ -56,6 +56,12 @@ I designed mining as a progression across staged mine areas. [Browse the mining 
 ![KavCraft miner minion working with its custom 3×3 platform](assets/minions/01-minyon-madenci-3x3.png)
 
 [See the miner, fisher, and fuel screenshots](docs/MINION_GALLERY.md).
+
+## Dörtyol preview
+
+![Overview of Dörtyol's central spawn and four surrounding islands](assets/dortyol/02-four-islands.jpg)
+
+[See the mob encounters and area overview](docs/DORTYOL_GALLERY.md).
 
 ## KavCraft Radio preview
 
