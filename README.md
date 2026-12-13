@@ -29,7 +29,7 @@ flowchart TB
 
 ### Technologies
 
-- Minecraft Java server, running on a VDS
+- Minecraft Java server on Purpur 26.2 (build 2612), running on a VDS
 - BentoBox and BSkyBlock
 - Java-based BentoBox addons, Skript, and plugin integrations
 - Custom player-facing progression and service systems

@@ -1,6 +1,6 @@
 # Architecture
 
-I run KavCraft production on a VDS. BentoBox and BSkyBlock form the island foundation; I build on top of them with my own addons, third-party plugins, and custom gameplay systems.
+I run KavCraft production on Purpur 26.2 (build 2612) on a VDS. BentoBox and BSkyBlock form the island foundation; I build on top of them with my own addons, third-party plugins, and custom gameplay systems.
 
 ```mermaid
 flowchart TB

@@ -1,6 +1,6 @@
 # Economy System
 
-I keep four project value types separate in this overview. The project materials do not establish a complete set of exchange paths between them, so I do not imply that one balance can be converted into another.
+I keep four value types distinct in this overview: primary money, island Öz, Maden Öz, and KavCoin. Each has its own market or trade flow. I do not combine them into one balance or imply that every value can be exchanged for another.
 
 | Value type | How I describe it |
 |---|---|

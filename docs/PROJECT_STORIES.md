@@ -12,7 +12,7 @@ I developed two BentoBox addons: KavCraftIslandManager and KavCraftUpgrades. The
 
 ## Öz — my island economy
 
-I designed and built the Öz system myself, end to end. Each spawner type credits its own hourly Öz output directly to the shared island balance, and the island owner can spend that balance in the Öz Market. I tied the flow to island identity so production and spending stay with the right island. I tested the hourly payout, ownership, and spending flow extensively and found no issues in the tested paths. I keep Öz separate from primary money, Maden Öz, and KavCoin. The gallery shows one example spawner rate; I keep the full rate table, prices, and internal calculations private.
+I designed and built the Öz system myself, end to end. Each spawner type credits its own hourly Öz output directly to the shared island balance, and the island owner can spend that balance in the Öz Market. I tied the flow to island identity so production and spending stay with the right island. I tested the hourly payout, ownership, and spending flow extensively and found no issues in the tested paths. I keep Öz separate from primary money, Maden Öz, and KavCoin, each of which has its own market or trade flow. The gallery shows one example spawner rate; I keep the full rate table, prices, and internal calculations private.
 
 **Status:** Custom system developed by me; detailed implementation stays private.
 

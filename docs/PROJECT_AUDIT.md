@@ -7,10 +7,10 @@ I reviewed my project materials and kept this audit at portfolio level. I use **
 | Area | Status | What I can confirm |
 |---|---|---|
 | Production hosting | Verified | I run KavCraft production on a VDS. |
-| Active server build | Unknown | I do not identify an active Purpur/Paper build because my project materials do not establish the production build reliably. |
+| Active server build | Verified | I run Purpur 26.2, build 2612, on KavCraft. |
 | Skyblock platform | Verified | I use BentoBox with BSkyBlock. |
-| Custom development | Partially Verified | I developed custom BentoBox addons and built the mining progression and Öz system; I keep private implementation code out of this portfolio. |
-| Economy | Partially Verified | I built the island-scoped Öz system myself and keep it distinct from primary money, Maden Öz, and KavCoin. This portfolio does not describe every balance flow or conversion. |
+| Custom development | Verified | I have developed or customized features across many plugins, and the custom systems described here run on my production VDS. I distinguish my additions from third-party plugin bases and keep private source code out of this portfolio. |
+| Economy | Verified | I keep primary money, Öz, Maden Öz, and KavCoin as separate value systems, each with its own market or trade flow. I do not present them as a shared balance or claim that every value can be exchanged for another. |
 | Rank hierarchy | Unknown | I do not publish a VIP group hierarchy as a confirmed structure. |
 | Performance | Verified | I tested KavCraft on my VDS with 100 concurrent players while maintaining 20 TPS. |
 | KavCraft Radio | Verified | I built and run my custom game-to-browser radio system on my VDS. |
