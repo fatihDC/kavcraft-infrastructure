@@ -41,8 +41,8 @@ flowchart TB
 - **Dörtyol:** I built a four-route warp from the main spawn to forest, ice, volcano, and desert islands, each with a different mob challenge.
 - **Farmer:** I configured a 10-level storage and sales progression.
 - **Minion roles:** I extended an existing minion platform with a miner that creates a 3×3 automatic excavation platform and a fisher with a dedicated fishing pool. I also built a custom coal-fuel flow. [See the screenshots](docs/MINION_GALLERY.md).
-- **Economy:** I built the island-scoped Öz system myself and keep it distinct from primary money, Maden Öz, and KavCoin.
-- **Spawner and island features:** I connected spawner activity with island Öz and its market through the project configuration.
+- **Economy:** I built Öz as a shared island balance. Spawner-specific hourly production is credited directly to the island, and the island owner can spend it in the Öz Market. I keep Öz separate from primary money, Maden Öz, and KavCoin.
+- **Spawner and island features:** I connected spawner output with Farmer storage while keeping item production separate from the Öz balance.
 - **KavCraft Radio:** I built the plugin, infrastructure, and service layer end to end. I designed `/radyo` to generate a player-specific link that opens a browser audio player in the background and displays the linked player’s in-game name and rank. Players change channels, control playback, and adjust volume in game without switching tabs. I run it on my VDS.
 
 ## Mining system preview
@@ -72,6 +72,7 @@ I tested KavCraft on my production VDS with **100 concurrent players while maint
 - [Project audit](docs/PROJECT_AUDIT.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Economy system](docs/ECONOMY_SYSTEM.md)
+- [Öz economy screenshots](docs/OZ_ECONOMY_GALLERY.md)
 - [Custom systems](docs/CUSTOM_SYSTEMS.md)
 - [Project stories](docs/PROJECT_STORIES.md)
 - [Performance](docs/PERFORMANCE.md)

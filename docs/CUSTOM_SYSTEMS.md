@@ -5,3 +5,5 @@ I work across BentoBox island management, mining and fishing progression, minion
 I keep private source code, server configuration, and operational details out of this portfolio.
 
 For screenshots of my custom minion roles and fuel flow, see the [Minion gallery](MINION_GALLERY.md).
+
+For a visual look at my island Öz flow, see the [Öz economy gallery](OZ_ECONOMY_GALLERY.md).

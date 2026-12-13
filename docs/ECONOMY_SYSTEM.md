@@ -1,6 +1,6 @@
 # Economy System
 
-I designed and built the island-scoped Öz system myself, connecting spawner activity with an island balance and its own market. I keep it separate from primary money, Maden Öz, and KavCoin. I do not imply that these values are interchangeable.
+I keep four project value types separate in this overview. The project materials do not establish a complete set of exchange paths between them, so I do not imply that one balance can be converted into another.
 
 | Value type | How I describe it |
 |---|---|
@@ -13,8 +13,16 @@ I designed and built the island-scoped Öz system myself, connecting spawner act
 flowchart LR
   KavCraft["KavCraft economy"] --> Money["Primary money"]
   KavCraft --> IslandOz["Island Öz"]
+  Spawner["Spawner type"] -->|"Type-specific hourly output"| IslandOz
+  IslandOz -->|"Island-owner spending"| Market["Öz Market"]
   KavCraft --> MadenOz["Maden Öz"]
   KavCraft --> KavCoin["KavCoin"]
 ```
 
 I keep detailed balances, player records, prices, and balancing formulas private. The diagram names the value types only; it does not show conversion or exchange relationships.
+
+## Island Öz flow
+
+I credit spawner-specific hourly Öz output directly to the shared island balance. The island owner can spend it in the Öz Market. I tested the payout and spending flow extensively. I keep exact per-spawner rates, current balances, and internal calculations private.
+
+**Screenshots:** [Open the Öz economy gallery](OZ_ECONOMY_GALLERY.md).

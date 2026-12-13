@@ -2,6 +2,8 @@
 
 I build and run KavCraft, my Minecraft Skyblock project on a VDS. I work on the infrastructure and player-facing systems that bring the server together, including BentoBox and BSkyBlock addons, my 14-step mining-skill progression across staged mine areas, a 10-level Farmer system, and my own island-scoped Öz economy.
 
+I built my Öz system as a shared island economy: each spawner type credits the island with its own hourly output, and the island owner can spend that balance in the Öz Market.
+
 At the main spawn, I built Dörtyol, a four-route warp hub linking forest, ice, volcano, and desert islands, each with its own mob challenge. I built KavCraft Radio end to end too, including its plugin, infrastructure, and service layer. I designed `/radyo` to generate a player-specific link that opens the browser player in the background and displays the linked player’s in-game name and rank. Players change channels, start or stop playback, and adjust volume in game without switching tabs.
 
 I also extended an existing minion platform with two custom role loops: a miner that creates a 3×3 excavation area and a fisher that works from a dedicated pool. I built a fuel interface for their work cycle as well.
