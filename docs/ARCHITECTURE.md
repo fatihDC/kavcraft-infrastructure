@@ -26,7 +26,7 @@ I built KavCraftIslandManager and KavCraftUpgrades as separate BentoBox addons. 
 
 ## KavCraft Radio
 
-I built KavCraft Radio's plugin and service myself. Players use /radyo to get a link for their account; it opens in a background browser tab and shows their in-game name and rank. The audio plays in the browser, but players choose channels and control playback and volume from in-game menus.
+I built the plugin, infrastructure, and service behind KavCraft Radio, and run them on my VDS. Players use /radyo to get a personal link that opens the page in a background browser tab. It shows their in-game name and rank; they choose the station and control playback and volume from the game.
 
 ```mermaid
 sequenceDiagram

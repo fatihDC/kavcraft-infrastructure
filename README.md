@@ -29,7 +29,7 @@ flowchart TB
 
 ### Technologies
 
-- Minecraft Java server on Purpur 26.2 (build 2612), running on a VDS
+- Minecraft Java server on Purpur
 - BentoBox and BSkyBlock
 - Java-based BentoBox addons, Skript, and plugin integrations
 - Custom gameplay and service systems
@@ -43,7 +43,7 @@ flowchart TB
 - **Minions:** I customized an existing minion plugin with a 3×3 miner platform, a fisher's pool, and my own coal-fuel flow. [See the screenshots](docs/MINION_GALLERY.md).
 - **Economy:** Spawners add Öz to their island's shared balance at different hourly rates. The island owner can spend it in the Öz Market. Öz, primary money, Maden Öz, and KavCoin are separate, each with its own market or trade flow.
 - **Spawner and island features:** I connected spawner drops to Farmer storage; that item flow stays separate from Öz.
-- **KavCraft Radio:** I built the plugin and service. The /radyo command opens a player-specific browser page in the background. It shows the linked player's in-game name and rank, while channel and volume controls stay in the game.
+- **KavCraft Radio:** I built the plugin, infrastructure, and service, and run them on my VDS. The /radyo command opens a player-specific browser page in the background. It shows the linked player's in-game name and rank, while channel and volume controls stay in the game.
 
 ## Mining preview
 

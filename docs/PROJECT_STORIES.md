@@ -56,7 +56,7 @@ I set up Farmer as a 10-level storage and sales progression. I also worked on se
 
 ## KavCraft Radio
 
-I built KavCraft Radio's plugin and service myself and run them on my VDS. Players use /radyo to get a personal link that opens the radio page in the background. The page shows the player's in-game name and rank; channel and volume controls stay in the game.
+I built KavCraft Radio's plugin, infrastructure, and service, and run it on my VDS. Players use /radyo to get a personal link that opens the radio page in the background. The page shows the player's in-game name and rank; channel and volume controls stay in the game.
 
 **Screenshots:** [Open the radio gallery](RADIO_GALLERY.md).
 

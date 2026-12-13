@@ -6,7 +6,7 @@ One feature I'm especially proud of is Öz. Spawners add Öz to their island's s
 
 Dörtyol is a four-island combat route around the main spawn. I built on a third-party mob plugin and added around 30 mob variants with custom effects and hit behavior.
 
-I also built KavCraft Radio, including its plugin and service. Players use /radyo to open a personal browser link in the background. The page shows their in-game name and rank, while channel, playback, and volume controls stay in the game.
+I also built KavCraft Radio's plugin, infrastructure, and service, and run it on my VDS. Players use /radyo to open a personal browser link in the background. The page shows their in-game name and rank, while channel, playback, and volume controls stay in the game.
 
 I customized an existing minion plugin too: the miner works on a 3×3 platform, the fisher has its own pool, and both use my fuel system. I tested KavCraft with 100 concurrent players while keeping 20 TPS on my VDS.
 

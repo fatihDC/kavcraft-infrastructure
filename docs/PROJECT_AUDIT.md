@@ -9,7 +9,7 @@ Here's what I can confirm about KavCraft. **Verified** means I've confirmed it o
 | Production hosting | Verified | KavCraft runs on my VDS. |
 | Active server build | Verified | I run Purpur 26.2, build 2612. |
 | Skyblock platform | Verified | I use BentoBox with BSkyBlock. |
-| Custom development | Verified | I've built or customized features across many plugins. The systems described here run on my VDS; I call out third-party plugin bases where relevant. |
+| Custom development | Verified | I've built or customized features across many plugins. I mark which systems run on my VDS and which are still local pilots, and I credit third-party plugin bases. |
 | Economy | Verified | Primary money, Öz, Maden Öz, and KavCoin are separate value systems, each with its own market or trade flow. I don't describe them as one balance or claim every value can be exchanged for another. |
 | Rank hierarchy | Unknown | I haven't added the VIP group order yet; I'll update it after I check what can be shared. |
 | Performance | Verified | I tested with 100 concurrent players and held 20 TPS on my VDS. |
